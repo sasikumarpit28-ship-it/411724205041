@@ -25,11 +25,11 @@ public class sasiarray{
 
         // System.out.println(arr.length); GIVES THE SIZE OF THE ARRAY
         public static int calculateSum(int[] arr) {
-            int sum = 0;
+            int target = 7;
             for (int i = 0; i < arr.length; i++) {
-                sum += arr[i];
+                target = arr[i];
             }
-            return sum;
+            return target;
         }        
 
 }

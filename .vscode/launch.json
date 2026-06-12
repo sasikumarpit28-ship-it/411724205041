@@ -6,6 +6,48 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Atm",
+            "request": "launch",
+            "mainClass": "Atm",
+            "projectName": "HTML_72d921a4"
+        },
+        {
+            "type": "java",
+            "name": "FuelEfficency",
+            "request": "launch",
+            "mainClass": "FuelEfficency",
+            "projectName": "HTML_72d921a4"
+        },
+        {
+            "type": "java",
+            "name": "sasisumofmark",
+            "request": "launch",
+            "mainClass": "sasisumofmark",
+            "projectName": "HTML_72d921a4"
+        },
+        {
+            "type": "java",
+            "name": "sasirollno",
+            "request": "launch",
+            "mainClass": "sasirollno",
+            "projectName": "HTML_72d921a4"
+        },
+        {
+            "type": "java",
+            "name": "sasiebbill",
+            "request": "launch",
+            "mainClass": "sasiebbill",
+            "projectName": "HTML_72d921a4"
+        },
+        {
+            "type": "java",
+            "name": "sasiifelse",
+            "request": "launch",
+            "mainClass": "sasiifelse",
+            "projectName": "HTML_72d921a4"
+        },
+        {
+            "type": "java",
             "name": "sasiarraymaxnum",
             "request": "launch",
             "mainClass": "sasiarraymaxnum",

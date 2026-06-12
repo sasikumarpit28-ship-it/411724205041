@@ -1,85 +1,76 @@
-body{
-    color:brown;
-    background-color: rgb(205, 156, 156);
-
+body {
+    color: green;
+    background-color: aquamarine;
 }
-/* p{
-    font-size:xx-large;
-    font-family: fantasy;
-    font-style: italic;
-    
 
-} */
-img{
-    height: auto;
-    width: 100%;
-    border-radius: 500px;
-}
-@media (min-width: 320px) {
+@media (max-width: 600px){
     img{
-        height: auto;;
         width: 100%;
+        height: auto;
     }
 }
 
-video{
-    height: 500px;
-    width: 500px;
-
+video {
+    width: 100%;
+    height: auto;
 }
-ol{
-    list-style-type:upper-roman;
 
+ol {
+    list-style-type: lower-alpha;
 }
-ul{
+
+ul {
     list-style-type: none;
 }
-button{
-    background-color: rgb(221, 217, 225);
+
+button {
+    background-color: beige;
     padding: 20px;
-    margin: 30px;
+    margin: 20px;
 }
 
-button:hover{
-    background-color: rgb(146, 214, 0);
+button:hover {
+    background-color: green;
 }
-h1{
-    padding: 100px;
+
+h1 {
+    padding: 50px;
     border: 3px solid red;
     margin: 30px;
-
 }
-nav{
+
+nav {
     display: flex;
-    flex-direction:column;
+    flex-direction: column;
     gap: 20px;
 }
 
-@media(min-width:1024px){
+@media (min-width: 1024px){
     nav{
-        display: flex;
         flex-direction: row;
         gap: 50px;
     }
 }
-#p1{
+
+#p1 {
     font-style: italic;
 }
-#p2{
+
+#p2 {
     font-style: normal;
 }
 
-.group{
-    font-size: xx-large                                 ;
+.group {
+    font-size: xx-large;
 }
-/* .grid{
-    display: grid;   
-    grid-template-columns: 33% 33% 33%;
-    
-} */
-@media(min-width:1024px){
-    .grid{
-    display:grid;
-    grid-template-columns: 33% 33% 33%;
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 600px){
+    .grid {
+        grid-template-columns: 1fr;
     }
 }
