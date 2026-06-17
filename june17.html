@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Example</title>
+</head>
+<body>
+
+    <h2>Open Console (F12) to See Output</h2>
+
+    <script>
+        console.log("A");
+
+        setTimeout(() => {
+            console.log("D");
+        }, 2000);
+
+        setTimeout(() => {
+            console.log("B");
+        }, 0);
+
+        console.log("C");
+
+        function example() {
+            console.log("Normal Function");
+        }
+
+        const example1 = () => {
+            console.log("Hello");
+        };
+
+        const promise = new Promise((resolve, reject) => {
+            const success = true;
+
+            if (success) {
+                resolve("Done");
+            } else {
+                reject("Fail");
+            }
+        });
+
+        promise
+            .then((message) => {
+                console.log(message);
+            })
+            .catch((error) => {
+                console.log(error);
+            });
+
+        example();
+        example1();
+    </script>
+
+</body>
+</html>
